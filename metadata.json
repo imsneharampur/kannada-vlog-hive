@@ -1,0 +1,6 @@
+{
+  "name": "The Kannada Vlog Hive – AI Creator Studio",
+  "description": "End-to-end AI YouTube automation, Kannada scriptwriting, voiceover, FFmpeg video production, SEO, publishing, and analytics studio for The Kannada Vlog Hive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
