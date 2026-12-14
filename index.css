@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', 'Noto Sans Kannada', sans-serif;
+    --font-sans: 'DM Sans', 'Noto Sans Kannada', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-kannada: 'Noto Sans Kannada', 'Baloo Tamma 2', sans-serif;
+    --font-kannada-serif: 'Noto Serif Kannada', serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-kannada {
+    font-family: var(--font-kannada);
+  }
+
+  .font-kannada-serif {
+    font-family: var(--font-kannada-serif);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

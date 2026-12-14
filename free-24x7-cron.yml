@@ -1,0 +1,21 @@
+name: Free 24x7 Kannada Vlog Hive Automation
+
+on:
+  schedule:
+    # Runs every hour for $0/month on GitHub Actions
+    - cron: '15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  trigger-studio-scheduler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger 24/7 Studio Research & Scheduled Upload Tick
+        run: |
+          if [ -z "${{ secrets.STUDIO_APP_URL }}" ]; then
+            echo "Set STUDIO_APP_URL repository secret (e.g. https://your-app.onrender.com)"
+            exit 0
+          fi
+          curl -fsS -X POST "${{ secrets.STUDIO_APP_URL }}/api/scheduler/tick" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json"
